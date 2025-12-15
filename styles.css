@@ -37,6 +37,13 @@ button:hover > svg{
     fill: var(--primary-color);
 }
 
+#data {
+    background-color: var(--tertiary-color);
+    color: var(--primary-color);
+    margin: 5rem;
+    padding: 1rem;
+}
+
 form {
     display: flex;
     gap: .6rem;
