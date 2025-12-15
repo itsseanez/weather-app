@@ -1,0 +1,72 @@
+:root {
+    --primary-color: #252422;
+    --secondary-color: #403D39;
+    --tertiary-color: #CCC5B9;
+    --auxillary-color: #EB5E28;
+    --white-color: #FFFCF2;
+    --font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    height: min-content;
+}
+
+body {
+    background-color: var(--white-color);
+    color: var(--primary-color);
+}  
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+
+    background-color: inherit;
+    color: var(--auxillary-color);
+    text-align: center;
+    font-size: 5rem;
+    padding: 0;
+    box-shadow: none;
+}
+
+button:hover > svg{
+    fill: var(--primary-color);
+}
+
+form {
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    padding: 2rem;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+input {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--secondary-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+search {
+    margin: 1rem;
+}
+
+svg {
+    fill: var(--auxillary-color);
+    width: .5em;
+    height: .5em;
+    display: block;
+}
+
